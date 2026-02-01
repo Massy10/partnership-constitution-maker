@@ -1,0 +1,5 @@
+
+L145: "const jsonMatch = text.match(/```json\\\\s*([\\\\s\\\\S]*?)\\\\s*```/);"
+L152: "cleanText = text.replace(/```json\\\\s*([\\\\s\\\\S]*?)\\\\s*```/, '').trim();"
+L189: "const jsonMatch = text.match(/```json\\\\s*([\\\\s\\\\S]*?)\\\\s*```/);"
+L196: "cleanText = text.replace(/```json\\\\s*([\\\\s\\\\S]*?)\\\\s*```/, '').trim();"
